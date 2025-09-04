@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive web design</title>
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- fomtAwesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- normalize -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/syle.css">
+</head>
+<body>
+    
+<!-------------------- start navbar -------------------------->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-warning" href="#">
+                <img src="image/logo2.png" alt="">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main" aria-controls="main" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="main">
+                
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link text-light p-2 p-lg-3 active" aria-current="page" href="#">Home</a>
+                    </li> 
+                    <li class="nav-item">
+                        <a class="nav-link text-light p-2 p-lg-3" href="#">services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light p-2 p-lg-3" href="#">portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light p-2 p-lg-3" href="#">about</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light p-2 p-lg-3" href="#">contact</a>
+                    </li>
+                </ul>
+                <div class="search ps-3 pe-3 d-none d-lg-block">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <a href="#" class="btn main-btn rounded-pill">login</a>
+            </div>
+        </div>
+    </nav>
+<!------------------------- end navbar ------------------------->
+
+<!------------------------- start landing ------------------------->
+    <div class="landing d-flex justify-content-center align-items-center">
+        <div class="container">
+            <div class="text-center text-light">
+                <h1 class="fs-1  mb-2">Taste The Creativity</h1>
+                <p class="fs-6 text-white-50 mb-4">We make awesome graphic and web design</p>
+                <a href="#" class="btn main-btn rounded-pill">Get Start</a>
+            </div>
+        </div> 
+    </div>
+<!------------------------- end landing ------------------------->
+
+<!------------------------- start features ------------------------->
+    <div class="features text-center pt-5 pb-5">
+        <div class="container">
+            <div class="main-title mb-5 position-relative">
+                <span><i class="fa-solid fa-trophy"></i></span>
+                <h1 class="m-0">we are good at</h1>
+                <p class="text-black-50 text-uppercase mt-2">some of thease stuff under</p>
+            </div>
+            <div class="row align-content-center justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <div class="feat">
+                        <div class="icon-holder position-relative">
+                            <i class="fa-solid fa-1 position-absolute bottom-0 number"></i>
+                            <i class="fa-solid fa-pencil fa-4x position-absolute bottom-0 icon"></i>
+                        </div>
+                        <h4 class="mt-3 mb-3 text-uppercase">graphic design</h4>
+                        <p class="text-black-50 lh-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae aspernatur tempore explicabo a consequatur ea dolores.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feat">
+                        <div class="icon-holder position-relative">
+                            <i class="fa-solid fa-2 position-absolute bottom-0 number"></i>
+                            <i class="fa-solid fa-tv fa-4x position-absolute bottom-0 icon"></i>
+                        </div>
+                        <h4 class="mt-3 mb-3 text-uppercase">graphic design</h4>
+                        <p class="text-black-50 lh-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae aspernatur tempore explicabo a consequatur ea dolores.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feat">
+                        <div class="icon-holder position-relative">
+                            <i class="fa-solid fa-3 position-absolute bottom-0 number"></i>
+                            <i class="fa-solid fa-plug fa-4x position-absolute bottom-0 icon"></i>
+                        </div>
+                        <h4 class="mt-3 mb-3 text-uppercase">graphic design</h4>
+                        <p class="text-black-50 lh-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae aspernatur tempore explicabo a consequatur ea dolores.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!------------------------- end features ------------------------->
+
+<!------------------------- start our-work ------------------------->
+    <div class="our-work text-center pt-5 pb-5">
+        <div class="container">
+            <div class="main-title mb-5 position-relative">
+                <span><i class="fa-solid fa-trophy"></i></span>
+                <h1 class="m-0">we make this</h1>
+                <p class="text-black-50 text-uppercase mt-2">some of thease stuff under</p>
+            </div>
+            <ul class="list-unstyled d-flex justify-content-center mt-5 m-5">
+                <li class="active rounded-pill text-capitalize">all</li>
+                <li class="text-capitalize">design</li>
+                <li class="text-capitalize">code</li>
+                <li class="text-capitalize">photo</li>
+                <li class="text-capitalize">app</li>
+            </ul>
+            <div class="row">
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="box mb-3 bg-white" data-work="Application">
+                        <img class="img-fluid" src="image/img1.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="box bg-white" data-work="Application">
+                        <img class="img-fluid" src="image/img2.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="box bg-white" data-work="Application">
+                        <img class="img-fluid" src="image/img3.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="box bg-white" data-work="Application">
+                        <img class="img-fluid" src="image/img4.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="box bg-white" data-work="Application">
+                        <img class="img-fluid" src="image/img5.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="box bg-white" data-work="Application">
+                        <img class="img-fluid" src="image/img6.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="box bg-white" data-work="Application">
+                        <img class="img-fluid" src="image/img7.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+                    <div class="box bg-white" data-work="Application">
+                        <img class="img-fluid" src="image/img8.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center mt-5">
+                <a href="#" class="btn main-btn rounded-pill text-uppercase">want more</a>
+            </div>
+        </div>
+    </div> 
+<!------------------------- end  our-work  ------------------------->
+
+<!------------------------- start  stuff  ------------------------->
+    <div class="stuff pt-5">
+        <div class="container">
+            <div class="main-title mb-5 position-relative text-center">
+                <span><i class="fa-solid fa-trophy"></i></span>
+                <h1 class="m-0">some stuff about us</h1>
+                <p class="text-black-50 text-uppercase mt-2">the great team</p>
+            </div>
+            <p class="description text-center mb-5 text-black-50 m-auto">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Modi dolores fugiat deserunt impedit eius corporis excepturi? Pariatur at ut a ex aspernatur cum ab dolorum eum cumque quo, dolorem maxime.</p>
+            <div class="row align-items-center">
+                <div class="col-lg-4 mb-4 text-center text-md-start">
+                    <div class="text">
+                        <h4 class="text-capitalize">retina design</h4>
+                        <p class="text-black-50 fs-6"> nostrum sapiente deleniti debitis fugiat mollitia. Neque temporibus nobis nisi eaque tempora iure soluta accusantium odio consequatur?</p>
+                        <p class="text-black-50 fs-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus nostrum aperiam libero nisi? Exercitationem sapiente deleniti debitis fugiat mollitia. Neque temporibus nobis </p>
+                        <a href="#" class="btn main-btn rounded-pill text-uppercase">order me one</a>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="image">
+                        <img class="img-fluid" src="image/about.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!------------------------- end  stuff  ------------------------->
+
+<!------------------------- start  team  ------------------------->
+    <div class="team text-center pt-5 pb-5">
+        <div class="container pt-5 pb-5">
+            <h2 class="text-capitalize fw-bold">meet the team</h2>
+            <p class="text-black-50 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi sed earum vero fugiat labore. Reiciendis nesciunt tenetur fugit perspiciatis! Fugiat cum iusto eum nam sapiente saepe eos, suscipit esse beatae?</p>
+            
+            <div class="row">
+                <div class="col-md-6 col-lg-3">
+                    <div class="box bg-white">
+                        <img class="img-fluid" src="image/shop_01.jpg" alt="">
+                        <h4 class="p-3 text-light">luke skywalker</h4>
+                        <blockquote class="text-black-50 p-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, similique.</blockquote>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="box bg-white">
+                        <img class="img-fluid" src="image/shop_02.jpg" alt="">
+                        <h4 class="p-3 text-light">luke skywalker</h4>
+                        <blockquote class="text-black-50 p-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, similique.</blockquote>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="box bg-white">
+                        <img class="img-fluid" src="image/shop_03.jpg" alt="">
+                        <h4 class="p-3 text-light">luke skywalker</h4>
+                        <blockquote class="text-black-50 p-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, similique.</blockquote>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="box bg-white">
+                        <img class="img-fluid" src="image/shop_04.jpg" alt="">
+                        <h4 class="p-3 text-light">luke skywalker</h4>
+                        <blockquote class="text-black-50 p-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, similique.</blockquote>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+<!------------------------- end  team  ------------------------->
+<!------------------------- start  techs  ------------------------->
+    <div class="techs pt-5 pb-5 text-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 mt-3 mb-3">
+                    <img class="img-fluid" src="image/brand_01.png" alt="">
+                </div>
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 mt-3 mb-3">
+                    <img class="img-fluid" src="image/brand_02.png" alt="">
+                </div>
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 mt-3 mb-3">
+                    <img class="img-fluid" src="image/brand_03.png" alt="">
+                </div>
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 mt-3 mb-3">
+                    <img class="img-fluid" src="image/brand_04.png" alt="">
+                </div>
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 mt-3 mb-3">
+                    <img class="img-fluid" src="image/brand_02.png" alt="">
+                </div>
+                <div class="col-6 col-sm-6 col-md-4 col-lg-2 mt-3 mb-3">
+                    <img class="img-fluid" src="image/brand_03.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+<!------------------------- end  techs  ------------------------->
+
+<!------------------------- start  project  ------------------------->
+    <div class="project text-center pt-5 pb-5 text-light">
+        <div class="container">
+            <h2 class="text-capitalize">start your pprojext now</h2>
+            <p class="text-white-50">Lorem ipsum dolorm your pprojext now optio! Consequuntur, quaerat. Iure?</p>
+            <div class="d-flex justify-content-center mt-5 mb-5">
+                <a href="#" class="btn main-btn rounded-pill text-uppercase">start project</a>
+            </div>
+        </div>
+    </div>
+<!------------------------- end  project  ------------------------->
+
+<!------------------------- start  blog  ------------------------->
+    <div class="blog pt-5 pb-5">
+        <div class="container">
+            <div class="main-title text-center mb-5 position-relative">
+                <span><i class="fa-solid fa-trophy"></i></span>
+                <h1 class="m-0">read our blog</h1>
+                <p class="text-black-50 text-uppercase mt-2">new stories</p>
+            </div> 
+
+            <div class="row pt-4">
+                <div class="col-md-6 col-lg-4 mb-5">
+                    <div class="card">
+                        <img class="card-img-top" src="image/advert1-removebg-preview.png" alt="">
+                        <div class="card-body">
+                            <span class="text-black-50 text-capitalize">jan 17, 2022</span>
+                            <h5 class="card-title text-capitalize">some awesome blog title here</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-5">
+                    <div class="card">
+                        <img class="card-img-top" src="image/advert2-removebg-preview.png" alt="">
+                        <div class="card-body">
+                            <span class="text-black-50 text-capitalize">jan 17, 2022</span>
+                            <h5 class="card-title text-capitalize">some awesome blog title here</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-5">
+                    <div class="card">
+                        <img class="card-img-top" src="image/advert3-removebg-preview.png" alt="">
+                        <div class="card-body">
+                            <span class="text-black-50 text-capitalize">jan 17, 2022</span>
+                            <h5 class="card-title text-capitalize">some awesome blog title here</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center mb-5">
+                <a href="#" class="btn main-btn rounded-pill text-uppercase">more stories</a>
+            </div>
+        </div>
+    </div>
+<!------------------------- end  blog  ------------------------->
+
+<!------------------------- start  subscribe  ------------------------->
+    <div class="subscribe pt-5 pb-5 text-center text-md-start">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 col-lg-3">
+                    <div class="fw-bold my-h text-capitalize">subscribe to our newsletter:</div>
+                </div>
+                <div class="col-md-6 col-lg-7">
+                    <input class="w-100 text-light p-2 bg-transparent" type="text" placeholder="Enter Emaill Address" name="" id="">
+                </div>
+                <div class="col-md-6 col-lg-2">
+                    <input class="btn rounded-pill" type="submit" value="subscribe">
+                </div>
+            </div>
+        </div>  
+    </div>
+<!------------------------- end  subscribe  ------------------------->
+
+<!------------------------- start  foooter  ------------------------->
+    <div class="footer pt-5 pb-5 text-white-50 text-center text-md-start">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="info mb-5">
+                        <img class="mb-4" src="image/logo2.png" alt="">
+                        <p class="mb-5">natus velit quod corporis culpa. Corrupti illo sit fugiat harum alias. Voluptatibus debitis dolor voluptatum repudiandae neque.</p>
+                        <div class="copyright text-capitalize">
+                            created bt <span>abdelazem elwan</span>
+                            <div>&copy; 2022 - <span>Bondi inc</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2">
+                    <div class="links">
+                        <h5 class="text-light">Links</h5>
+                        <ul class="list-unstyled text-capitalize lh-lg">
+                            <li>home</li>
+                            <li>our services</li>
+                            <li>portfolio</li>
+                            <li>testimonials</li>
+                            <li>support</li>
+                            <li>terms and condition</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2">
+                    <div class="links">
+                        <h5 class="text-light">About</h5>
+                        <ul class="list-unstyled text-capitalize lh-lg">
+                            <li>sing in</li>
+                            <li>register</li>
+                            <li>about us</li>
+                            <li>blog</li>
+                            <li>contact us</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="contact">
+                        <h5 class="text-light text-capitalize">contact us</h5>
+                        <p class="lg-lg mt-3 mb-5">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae, similique minima!</p>
+                        <a class="btn rounded-pill main-btn w-100" href="#">grapherry@gmail.com</a>
+                        <ul class="d-flex mt-5 list-unstyled gap-3">
+                            <li>
+                                <a class="d-block text-light" href="#">
+                                    <i class="fa-brands fa-facebook fa-lg facebook rounded-circle p-2"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="d-block text-light" href="#">
+                                    <i class="fa-brands fa-twitter fa-lg twitter rounded-circle p-2"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="d-block text-light" href="#">
+                                    <i class="fa-brands fa-linkedin fa-lg linkedin rounded-circle p-2"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="d-block text-light" href="#">
+                                    <i class="fa-brands fa-youtube fa-lg youtube rounded-circle p-2"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!------------------------- end  foooter  ------------------------->
+
+
+
+
+
+    <!-- fomtAwesome js -->
+    <script src="js/all.min.js"></script>
+    <!--jquery استدعاء مكتبت ال  -->
+    <script src="js/jquery-3.7.1.slim.min.js"></script>
+    <!-- Bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!--  fill js استدعاء-->
+    <script src="js/costam.js"></script>
+</body>
+</html>
